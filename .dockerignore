@@ -1,0 +1,16 @@
+# Keep heavy data and local artifacts out of the build context / image.
+.git
+.gitignore
+data_download/data/
+data/
+outputs/
+**/*.fits
+**/*.fits.gz
+**/__pycache__/
+**/.ipynb_checkpoints/
+.atl/
+.claude/
+.venv/
+venv/
+env/
+*.png
