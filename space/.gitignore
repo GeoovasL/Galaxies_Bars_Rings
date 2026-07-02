@@ -1,0 +1,4 @@
+# The checkpoint ships to the Space (via deploy.sh) but must not bloat this repo.
+zoobot_base_natural.pt
+__pycache__/
+*.pyc

@@ -220,3 +220,15 @@ __marimo__/
 # Datos locales
 data/
 
+# Salidas generadas (checkpoints, registros, cachés) y enlaces a datos locales
+outputs/
+data_download/data
+data_download/classification_dataset.csv
+
+# Config/caché local del asistente, no forma parte del proyecto
+.claude/
+.atl/
+
+# Imágenes del sitio de revisión (pesadas, se regeneran con export_static_site.py)
+docs/img/
+

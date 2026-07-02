@@ -30,3 +30,7 @@ seaborn>=0.13
 # --- Notebook tooling (ranges so pip picks a Python 3.14 compatible build) ---
 jupyterlab>=4.2
 ipywidgets>=8.1
+ipykernel>=6
+
+# --- Interfaz de revisión (app.py) ---
+gradio>=5

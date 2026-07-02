@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Revisión de galaxias — anillos</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Revisión de galaxias — apoyo al investigador</h1>
+    <p class="lead">
+      La predicción actualmente la usaremos como una <strong>sugerencia</strong>,Contrastá
+      visualmente y usá la probabilidad para priorizar los casos dudosos
+      (probabilidad cerca del umbral) frente a los confiables.
+    </p>
+    <p id="meta" class="meta"></p>
+  </header>
+
+  <section class="controls">
+    <label>
+      Orden / filtro
+      <select id="mode">
+        <option value="ambiguous-first">Dudosos primero</option>
+        <option value="only-ambiguous">Solo dudosos</option>
+        <option value="only-confident">Solo confiables</option>
+      </select>
+    </label>
+    <label>
+      Banda de ambigüedad (|p − umbral|): <span id="band-val">0.15</span>
+      <input id="band" type="range" min="0" max="0.5" step="0.01" value="0.15" />
+    </label>
+    <label>
+      Buscar id
+      <input id="search" type="search" placeholder="id de galaxia" />
+    </label>
+    <span id="count" class="count"></span>
+  </section>
+
+  <main>
+    <section id="gallery" class="gallery" aria-label="Galaxias"></section>
+    <aside id="detail" class="detail" hidden></aside>
+  </main>
+
+  <p id="error" class="error" hidden></p>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
